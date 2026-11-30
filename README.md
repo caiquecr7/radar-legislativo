@@ -27,7 +27,7 @@ A partir do nome de um deputado e de um período, o notebook gera um **Boletim d
 2. Crie o segredo `GOOGLE_API_KEY` (ícone de chave na barra lateral) e libere o acesso ao notebook.
 3. Use *Ambiente de execução → Executar tudo*. No plano gratuito, a execução leva alguns minutos por causa do limite de chamadas.
 
-Para auditar outro deputado, altere `NOME_DEPUTADO`, `INICIO` e `FIM`.
+Para auditar outro deputado, preencha o formulário **Escolha o deputado e o período** (nome, data de início e data de fim) e execute tudo de novo. Os campos já vêm preenchidos com um exemplo, e o notebook mostra três sugestões de deputados. Se o nome ou o período tiver algum problema, ele para e explica o que ajustar.
 
 ## Limitações
 
@@ -38,3 +38,4 @@ A análise usa uma amostra do período e interpretações automáticas de um mod
 - Lucas Jácome Cabral
 - Gabriela Tamura Makibara
 - Caique Castro Rodrigues
+- Gabriel dos Santos Gomes
